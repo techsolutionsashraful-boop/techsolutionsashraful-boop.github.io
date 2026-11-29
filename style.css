@@ -1,28 +1,39 @@
 body {
-  front-family: Arial, sans-serif;
+  font-family: Arial, sans-serif;
   background-color: #f0f4f8;
   color: #222;
   text-align: center;
   padding: 40px;
-
 }
 h1 {
   color: #0d6e6e;
-
+}
+h2 {
+  color: #0d6e6e;
+  text-align: center;
+}
+h3 {
+  color: #0d6e6e;
 }
 p {
-  front-size:18px;
-
+  font-size: 18px;
 }
-<nav>
-  <a href="index.html">Home</a> |
-  <a href="#projects">Projects</a> |
-  <a href="#skills">Skills</a> |
-  <a href="#education">Education</a> |
-  <a href="cv.html">CV</a> |
-  <a href="#contact">Contact</a>
-</nav>
-
+nav {
+  background-color: white;
+  padding: 15px;
+  border-radius: 12px;
+  margin: 20px;
+  text-align: center;
+}
+nav a {
+  color: #0d6e6e;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 8px;
+}
+nav a:hover {
+  text-decoration: underline;
+}
 section {
   background-color: white;
   padding: 30px;
@@ -54,6 +65,7 @@ footer {
   color: white;
   padding: 20px;
   margin-top: 30px;
+  text-align: center;
 }
 footer a {
   color: white;
