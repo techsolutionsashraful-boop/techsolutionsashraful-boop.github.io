@@ -14,3 +14,11 @@ p {
   front-size:18px;
 
 }
+<nav>
+  <a href="index.html">Home</a> |
+  <a href="#projects">Projects</a> |
+  <a href="#skills">Skills</a> |
+  <a href="#education">Education</a> |
+  <a href="cv.html">CV</a> |
+  <a href="#contact">Contact</a>
+</nav>
