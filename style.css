@@ -22,3 +22,24 @@ p {
   <a href="cv.html">CV</a> |
   <a href="#contact">Contact</a>
 </nav>
+
+section {
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  margin: 20px;
+}
+hr {
+  border: none;
+  border-top: 2px solid #0d6e6e;
+  margin: 30px 20px;
+}
+button {
+  background-color: #0d6e6e;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
